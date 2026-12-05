@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+.registration-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px;
+  background: linear-gradient(135deg, #eaf2ff, #dce8fa);
+  font-family: Arial, sans-serif;
+}
+
+.registration-box {
+  width: 100%;
+  max-width: 450px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 40, 100, 0.12);
+}
+
+.registration-box h2 {
+  text-align: center;
+  color: #123d78;
+  margin-bottom: 28px;
+  font-size: 27px;
+}
+
+.registration-box input,
+.registration-box select {
+  width: 100%;
+  height: 48px;
+  margin-bottom: 17px;
+  padding: 0 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  background: #ffffff;
+}
+
+.registration-box input:focus,
+.registration-box select:focus {
+  border-color: #1769c2;
+  box-shadow: 0 0 0 3px rgba(23, 105, 194, 0.12);
+}
+
+.registration-box button {
+  width: 100%;
+  min-height: 48px;
+  border: none;
+  border-radius: 7px;
+  background: #1555a0;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: 0.3s;
+}
+
+.registration-box button:hover {
+  background: #0c3974;
+}
+
+.registration-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.registration-box .register-login {
+  text-align: center;
+  margin-top: 22px;
+  color: #555;
+  font-size: 14px;
+}
+
+.registration-box .register-login button {
+  width: auto;
+  min-height: auto;
+  margin: 0 0 0 7px;
+  padding: 5px 12px;
+  background: transparent;
+  color: #1555a0;
+  font-size: 15px;
+}
+
+.registration-box .register-login button:hover {
+  text-decoration: underline;
+}
+
+.message {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .registration-box {
+    padding: 25px 20px;
+  }
+}

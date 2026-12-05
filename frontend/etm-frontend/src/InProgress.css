@@ -1,0 +1,122 @@
+.inprogress-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f6fc;
+}
+
+.inprogress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.inprogress-header h1 {
+  color: #172554;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.inprogress-header p {
+  color: #64748b;
+  margin: 0;
+}
+
+.inprogress-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.inprogress-buttons button,
+.inprogress-edit {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.inprogress-buttons button:hover,
+.inprogress-edit:hover {
+  background: #3730a3;
+}
+
+.inprogress-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.inprogress-count {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  color: #4338ca;
+  font-weight: bold;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.inprogress-message {
+  color: #475569;
+  padding: 10px;
+}
+
+.inprogress-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.inprogress-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  border-left: 5px solid #6366f1;
+}
+
+.inprogress-card h3 {
+  color: #3730a3;
+  margin-top: 0;
+}
+
+.inprogress-card p {
+  color: #475569;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.inprogress-card label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+  color: #334155;
+}
+
+.inprogress-card select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+}
+
+.inprogress-edit {
+  width: 100%;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .inprogress-page {
+    padding: 15px;
+  }
+
+  .inprogress-header h1 {
+    font-size: 23px;
+  }
+}

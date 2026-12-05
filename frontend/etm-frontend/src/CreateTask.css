@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+.create-task-page {
+  min-height: 100vh;
+  padding: 35px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #edf3fb;
+  font-family: Arial, sans-serif;
+}
+
+.create-task-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 40, 100, 0.12);
+}
+
+.create-task-card h2 {
+  text-align: center;
+  color: #123d78;
+  margin-bottom: 8px;
+}
+
+.task-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 28px;
+}
+
+.create-task-card label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #26364a;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.create-task-card input,
+.create-task-card textarea,
+.create-task-card select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.create-task-card input:focus,
+.create-task-card textarea:focus,
+.create-task-card select:focus {
+  border-color: #1769c2;
+  box-shadow: 0 0 0 3px rgba(23, 105, 194, 0.1);
+}
+
+.create-task-card textarea {
+  resize: vertical;
+}
+
+.create-task-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 7px;
+  background: #1555a0;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.create-task-card button:hover {
+  background: #0c3974;
+}
+
+.create-task-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.create-task-card .task-back-button {
+  margin-top: 10px;
+  background: #26364a;
+}
+
+.task-success {
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
+
+.task-error {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
+
+@media (max-width: 500px) {
+  .create-task-card {
+    padding: 25px 18px;
+  }
+}

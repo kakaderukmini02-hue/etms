@@ -1,0 +1,93 @@
+.edit-task-container {
+  min-height: 100vh;
+  padding: 35px 15px;
+  background: #f4f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.edit-task-card {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.edit-task-card h2 {
+  color: #3730a3;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.edit-subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.edit-task-card label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.edit-task-card input,
+.edit-task-card textarea,
+.edit-task-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.edit-task-card input:focus,
+.edit-task-card textarea:focus,
+.edit-task-card select:focus {
+  border-color: #6366f1;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.edit-buttons button {
+  flex: 1;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.update-btn {
+  background: #4f46e5;
+}
+
+.back-btn {
+  background: #64748b;
+}
+
+.edit-message {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 15px 0;
+}
+
+@media (max-width: 500px) {
+  .edit-task-card {
+    padding: 20px;
+  }
+
+  .edit-buttons {
+    flex-direction: column;
+  }
+}

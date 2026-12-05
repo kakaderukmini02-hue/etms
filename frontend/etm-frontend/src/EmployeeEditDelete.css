@@ -1,0 +1,202 @@
+.employee-edit-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f3f4fb;
+}
+
+.employee-edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.employee-edit-header h1 {
+  color: #312e81;
+  font-size: 28px;
+  margin-bottom: 7px;
+}
+
+.employee-edit-header p {
+  color: #64748b;
+}
+
+.back-dashboard-btn,
+.refresh-employees-btn,
+.update-employee-btn,
+.cancel-employee-btn,
+.edit-employee-btn,
+.delete-employee-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.back-dashboard-btn {
+  background: #475569;
+}
+
+.refresh-employees-btn {
+  background: #4f46e5;
+}
+
+.update-employee-btn {
+  background: #16a34a;
+}
+
+.cancel-employee-btn {
+  background: #64748b;
+}
+
+.edit-employee-btn {
+  background: #2563eb;
+  margin-right: 7px;
+}
+
+.delete-employee-btn {
+  background: #dc2626;
+}
+
+.back-dashboard-btn:hover,
+.refresh-employees-btn:hover,
+.update-employee-btn:hover,
+.cancel-employee-btn:hover,
+.edit-employee-btn:hover,
+.delete-employee-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.employee-table-card,
+.employee-form-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.employee-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.employee-table-header h2,
+.employee-form-card h2 {
+  color: #312e81;
+  margin-bottom: 15px;
+}
+
+.employee-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+
+.employee-form-group label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.employee-form-group input,
+.employee-form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+}
+
+.employee-form-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.employee-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employee-management-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.employee-management-table th,
+.employee-management-table td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.employee-management-table th {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.employee-management-table tr:hover {
+  background: #f8fafc;
+}
+
+.employee-action-buttons {
+  white-space: nowrap;
+}
+
+.employee-message {
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+}
+
+.employee-message.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.employee-message.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.employee-info {
+  padding: 20px;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .employee-edit-page {
+    padding: 15px;
+  }
+
+  .employee-edit-header h1 {
+    font-size: 22px;
+  }
+
+  .employee-table-card,
+  .employee-form-card {
+    padding: 15px;
+  }
+
+  .employee-table-header {
+    align-items: flex-start;
+  }
+}
